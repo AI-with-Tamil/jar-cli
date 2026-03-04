@@ -18,7 +18,7 @@ A streamlined, terminal-based AI coding assistant. `jar-cli` empowers you to man
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/jar-cli.git
+git clone https://github.com/AI-with-Tamil/jar-cli.git
 cd jar-cli
 
 # Install dependencies

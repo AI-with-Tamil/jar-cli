@@ -40,7 +40,7 @@ export class OpenRouterClient {
       headers: {
         Authorization: `Bearer ${this.apiKey}`,
         "Content-Type": "application/json",
-        "HTTP-Referer": "https://github.com/your-username/jar-cli",
+        "HTTP-Referer": "https://github.com/AI-with-Tamil/jar-cli",
         "X-Title": "jar-cli",
       },
       body: JSON.stringify({ ...request, stream: true }),
